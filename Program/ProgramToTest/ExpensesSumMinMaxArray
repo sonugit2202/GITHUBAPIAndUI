@@ -1,0 +1,13 @@
+const expenses = [10, 20, 30, 40, 50];
+
+
+let total = expenses.reduce((sum, val) => sum+ val, 0)
+console.log(total);
+
+
+const highest = expenses.reduce((max, val) => {return val > max  ? val :max ; }, expenses[0]);
+console.log(highest);
+
+
+const lowest  = expenses.reduce((min, val)  => {return val < min ? val : min ;}, expenses[0]);
+console.log(lowest)
